@@ -8,6 +8,9 @@ For a database, this can be idealized by having a replica written by your primar
 # Account Admin Access:
 How do we keep one person from controlling critical elements? (Domains, Digital Ocean Counsel, Google Play) Ideally, nothing should be controlled by a single user rather GreenStand's board of directors should maintain control
 
+Create a separate organizational account and transfer domain name ownership to the organization?
+
+
 # Backup Status:
 Digital Ocean TreeTracker main server: weekly backup on
 Digital Ocean Dev servers: Not backed up
