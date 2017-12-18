@@ -10,9 +10,10 @@ How do we keep one person from controlling critical elements? (Domains, Digital 
 
 Create a separate organizational account and transfer domain name ownership to the organization?
 
-
 # Backup Status:
-Digital Ocean TreeTracker main server: weekly backup on
-Digital Ocean Dev servers: Not backed up
+
+treetracker.org - 188.166.33.48 (Digital Ocean droplet) DO backup ON 
+dev.treetracker.org - 178.62.253.53 (Digital Ocean droplet) DO backup ON 
+treetracker-api-dev - 45.55.4.155 (Digital Ocean droplets) DO backup ON 
 
 Github.com/greenstand: Not backed up
