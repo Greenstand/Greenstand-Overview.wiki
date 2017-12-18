@@ -5,6 +5,8 @@ Find out where else work that needs to be preserved is stored - this includes co
 
 For a database, this can be idealized by having a replica written by your primary db, a periodic database dump, and a copy of this dump to another provider’s object storage. 
 
+The DO droplet is not an inherently fault-tolerant machine - hypervisor outages - occasional data losses happen.
+
 # Account Admin Access:
 How do we keep one person from controlling critical elements? (Domains, Digital Ocean Counsel, Google Play) Ideally, nothing should be controlled by a single user rather GreenStand's board of directors should maintain control
 
