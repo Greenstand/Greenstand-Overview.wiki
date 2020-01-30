@@ -1,14 +1,14 @@
 **Zoom Level 2 and 3**
 
-[[images/zoom-level-2.png]
+[[images/zoom-level-2.png]]
 
 **Zoom Level 4 and 5**
 
-[[images/zoom-level-4.png]
+[[images/zoom-level-4.png]]
 
 **Zoom Level 6 and 7**
 
-[[images/zoom-level-6.png]
+[[images/zoom-level-6.png]]
 
 
 **SQL**
