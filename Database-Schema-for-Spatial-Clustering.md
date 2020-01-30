@@ -5,3 +5,18 @@ active_tree_region is a materialized view that is used as an optimization.  The 
 [[images/spatial-cluster-database-schema.png]]
 
 
+## SQL
+
+### active_tree_region Materialized View
+ SELECT tree_region.id,
+    region.id AS region_id,
+    region.centroid,
+    box2d(region.geom) AS bounding_box,
+    region.type_id,
+    tree_region.zoom_level
+   FROM tree_region
+     JOIN trees ON trees.id = tree_region.tree_id
+     JOIN region ON region.id = tree_region.region_id
+  WHERE trees.active = true;
+
+
