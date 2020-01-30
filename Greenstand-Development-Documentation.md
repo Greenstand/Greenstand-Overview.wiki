@@ -2,7 +2,7 @@ Welcome to the Greenstand Development Documentation Project!  We are working to 
 
 [[Web Map|Web Map Documentation Index]]
 
-[[Android|android-index]]
+[[Android|Android Documentation Index]]
 
 [[Admin Panel|admin-panel-index]]
 
