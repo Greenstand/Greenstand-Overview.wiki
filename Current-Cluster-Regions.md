@@ -8,7 +8,8 @@
 
 **Zoom Level 6 and 7**
 
-[[images/zoom-level-6.png]]
+[[images/zoom-level-6-africa.png]]
+[[images/zoom-level-6-tanzania.png]]
 
 
 **SQL**
