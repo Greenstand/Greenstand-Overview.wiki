@@ -1,0 +1,1 @@
+[[images/spatial-cluster-database-schema.png]]
