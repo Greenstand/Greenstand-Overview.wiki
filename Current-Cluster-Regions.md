@@ -14,8 +14,8 @@ In zoom level 2 and 3, we use a customized continents file (modified to avoid is
 
 At zoom levels 6 and 7 we have a global default grid of cluster regions.  In Tanzania we have a higher priority district level clustering.  No other geographic areas have custom regions for zoom levels 6 and 7, and so they default to the default grid.  However custom regions can be easily added to do regional tree counts.
 
-[[images/zoom-level-6-africa.png]]
-<img src="images/zoom-level-6-tanzania.png" height="24">
+<img src="images/zoom-level-6-africa.pn" height="240">
+<img src="images/zoom-level-6-tanzania.png" height="240">
 
 
 
