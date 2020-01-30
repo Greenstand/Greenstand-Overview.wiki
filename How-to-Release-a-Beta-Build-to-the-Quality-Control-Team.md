@@ -21,7 +21,7 @@
    4. In the field 'Custom config' paste the following value
 ```
 script:
-  - "fastlane android beta"
+  - "fastlane android beta_release"
 ```
    5. Click 'Trigger Custom Build'
 4. If the build completes successfully, a notification will be sent to #quality_control and #android on Greenstand's slack workspace
