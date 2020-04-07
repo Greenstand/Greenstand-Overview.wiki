@@ -1,7 +1,7 @@
-* admin-panel: (Tech - Developing admin panel)
-* Android: (Tech - developing android apps)
+* Admin-panel: (Tech - Developing Admin Panel)
+* Android: (Tech - Developing android apps)
 * Android_core: (Tech - android leaders)
-* Blockchain: (tech - exploring blockchain)
+* Blockchain: (Tech - exploring blockchain)
 * Bookkeeping: - !!Sensitive channel
 * Business-development: (Developing our business)
 * Building_Time: Keeping people in the loop and time tracking.
@@ -39,9 +39,12 @@
 * token_ui
 * Transactions: (Financial - Processing payments)
 * tree_talk
+## Design
 * ux_admin_panel
 * ux_android
 * ux_web_map
+## Tech
 * web_map (tech - Developing web map)
+## Projects
 * World_bank_project (tech, meeting specific needs for the world bank)
 * Whitelable_apps: (Tech - white label app requirements)
