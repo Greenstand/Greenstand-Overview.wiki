@@ -1,4 +1,4 @@
-##Community
+## Community
 * General: a place for everything non specific
 * Building_Time: Keeping people in the loop and time tracking.
 * Code_commits: (tech) for all the code flowing in to the project.
