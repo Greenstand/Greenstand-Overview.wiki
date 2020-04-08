@@ -7,58 +7,58 @@
 * Random (To build community and say anything random)
 
 ## UX/UI DESIGN 
-* Design: all things beautiful
+* design: all things beautiful
 * ux_admin_panel
 * ux_android
 * ux_web_map
 
 ## Tech
-* Development: Tech, general development questions
-* Dev_Team_Core 
-* Quality control (Tech - reporting and monitoring issues with code)
-* Admin-panel: (Tech - Developing Admin Panel)
-* Android: (Tech - Developing android apps)
-* Android_core: (Tech - android leaders)
+* development: Tech, general development questions
+* dev_Team_Core 
+* quality control (Tech - reporting and monitoring issues with code)
+* admin-panel: (Tech - Developing Admin Panel)
+* android: (Tech - Developing android apps)
+* android_core: (Tech - android leaders)
 * web_map (tech - Developing web map)
 * ci-cd: (Tech - continuous integration and continues development)
-* Data_analysis: (For managing data) !!Sensitive channel
-* Database: (Tech - developing the backend data base)
-* Tech_meanderings
-* Infrastructure: Tech, backend infrastructure
+* data_analysis: (For managing data) !!Sensitive channel
+* database: (Tech - developing the backend data base)
+* tech_meanderings
+* infrastructure: Tech, backend infrastructure
 * token_api_core
 * token_ui
-* Mobile API: Tech
+* mobile API: Tech
 
 ## Operations 
-* tokens
-* Grants: grant work
-* Business-development: (Developing our business)
-* Employ_to_Grow (operations)
-* Strategy
-* Human_realations: Internal human needs
-* Planting_operations: Dealing with on the ground challenges
-* Project management
+* grants: grant work
+* business-development: (Developing our business)
+* employ_to_Grow (operations)
+* strategy
+* human_realations: Internal human needs
+* planting_operations: Dealing with on the ground challenges
+* project management
 
 ## Financials
-* Transactions: (Financial - Processing payments)
-* Bookkeeping: - !!Sensitive channel
-* Finance: financial planning
+* tokens
+* transactions: (processing payments)
+* bookkeeping: 
+* finance: financial planning
 
 ## Marketing
-* Communications: (Perfecting out message)
-* Greenstand_web: greenstand website work
-* Marketing
+* communications: (Perfecting out message)
+* greenstand_web: greenstand website work
+* marketing
 
 ## Research
-* Blockchain: (Tech - exploring blockchain)
-* Ethics: A place to tease out and discuss the sticky ethical issues that GreenStand faces.
-* Gamefication: cool ideas around the platform
-* Research (trees and stuff)
+* blockchain: (Tech - exploring blockchain)
+* Ethics: A place to tease out and discuss the sticky ethical issues
+* gamefication: cool ideas around the platform
+* research (trees and stuff)
 
 ## Other
 * tree_talk
 
 ## Projects
-* World_bank_project (tech, meeting specific needs for the world bank)
-* Whitelable_apps: (Tech - white label app requirements)
-* Project white paper
+* world_bank_project (tech, meeting specific needs for the world bank)
+* whitelable_apps: (Tech - white label app requirements)
+* project white paper
