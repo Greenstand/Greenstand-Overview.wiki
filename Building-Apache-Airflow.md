@@ -22,6 +22,6 @@ apt-get install -y --no-install-recommends \
 
 
 pip3 install \
- apache-airflow[postgres,gcp]==1.10.10 \
+ apache-airflow[postgres,aws]==1.10.10 \
  --constraint \
         https://raw.githubusercontent.com/apache/airflow/1.10.10/requirements/requirements-python3.7.txt
