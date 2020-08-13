@@ -12,7 +12,7 @@ Organizational data is defined to be any data that falls under the jurisdiction 
 
 ### Default Data Access
 
-By default, data accessible by organizational admin users are limited to records in the trees table that have the planter_id or planting_organization_id column set to the access policy's organization entity id, and records in the planter table that have the organization_id or person_id column set to the access policy's organization entity id.
+By default, data accessible by organizational admin users are limited to records in the trees table that reference a planter through planter_id with person_id set to the access policy's organization entity id,  or planting_organization_id column set to the access policy's organization entity id, and records in the planter table that have the organization_id or person_id column set to the access policy's organization entity id.
 
 #### Hierarchical Data Access
 
