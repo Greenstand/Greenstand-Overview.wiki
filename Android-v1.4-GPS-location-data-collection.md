@@ -32,21 +32,20 @@ These position sensors are also described here: https://developer.android.com/gu
 ## Data Upload
 
 GPS Track data will be uploaded to S3 in a similar fashion to how tree and planter data is current uploaded.  The JSON format is as:
-`
-{
 
-   locations: [
-      {
-         'latitude' : <float>,
-         'longitude' : <float>,
-         'accuracy' : <float>,
-         'timestamp' : <integer>,
-         'tree_uuid' : <string>
-      },
-      ....
-   ]
-}
-`
+`{`
+  `locations: [`
+      `{`
+         `'latitude' : <float>,`
+         `'longitude' : <float>,`
+         `'accuracy' : <float>,`
+         `'timestamp' : <integer>,`
+         `'tree_uuid' : <string>`
+      `},`
+      `....`
+   `]`
+`}`
+
 
 Additional fields added to tree capture for steps and device orientation can be added to the existing tree_attributes array for adding experimental fields to a tree capture.  Using tree_attributes avoids requiring us to immediately implementat database changes in the mobile device and the cloud.
 
