@@ -23,6 +23,11 @@ GPS capture will be configurable.  At first this configuration can happen via gr
 
 ## Additional Data Capture
 
+### Step Counter
+The step counter (not step detector) is described here: https://developer.android.com/guide/topics/sensors/sensors_motion.  Since the step counter has a latency of 10s, we should capture the step counter output AFTER the image is capture (since the user will have had to wait for GPS convergence, giving the step counter time to catch up).  The single output number should saved to the tree record and uploaded.  Additionally, the step counter output from the previous tree captured should be subtracted from the step counter output for the current tree, and this value should be saved as delta_steps in the current tree record.
+
+### Gyroscope and Compass Heading
+These position sensors are also described here: https://developer.android.com/guide/topics/sensors/sensors_position.  We want to capture all components of the geomagnetic rotation position, and also use the methods described to compute and save the device's orientation.  These values should be captured or computed at the moment the image is captured (when the image capture button is pressed or immediately afterward). 
 
 
 
