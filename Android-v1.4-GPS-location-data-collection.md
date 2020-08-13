@@ -34,6 +34,7 @@ These position sensors are also described here: https://developer.android.com/gu
 GPS Track data will be uploaded to S3 in a similar fashion to how tree and planter data is current uploaded.  The JSON format is as:
 `
 {
+
    locations: [
       {
          'latitude' : <float>,
