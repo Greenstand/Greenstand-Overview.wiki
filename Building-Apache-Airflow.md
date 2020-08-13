@@ -4,6 +4,7 @@ apt update -y
 apt install python3-pip
 
 apt-get install python3-dev 
+apt-get install python3.7-dev
 
 apt-get install -y --no-install-recommends \
         freetds-bin \
