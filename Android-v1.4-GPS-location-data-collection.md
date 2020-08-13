@@ -29,5 +29,23 @@ The step counter (not step detector) is described here: https://developer.androi
 ### Gyroscope and Compass Heading
 These position sensors are also described here: https://developer.android.com/guide/topics/sensors/sensors_position.  We want to capture all components of the geomagnetic rotation position, and also use the methods described to compute and save the device's orientation.  These values should be captured or computed at the moment the image is captured (when the image capture button is pressed or immediately afterward). 
 
+## Data Upload
 
+GPS Track data will be uploaded to S3 in a similar fashion to how tree and planter data is current uploaded.  The JSON format is as:
+`
+{
+   locations: [
+      {
+         'latitude' : <float>,
+         'longitude' : <float>,
+         'accuracy' : <float>,
+         'timestamp' : <integer>,
+         'tree_uuid' : <string>
+      },
+      ....
+   ]
+}
+`
+
+Additional fields added to tree capture for steps and device orientation can be added to the existing tree_attributes array for adding experimental fields to a tree capture.  Using tree_attributes avoids requiring us to immediately implementat database changes in the mobile device and the cloud.
 
