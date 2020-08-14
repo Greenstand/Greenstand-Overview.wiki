@@ -1,5 +1,5 @@
 apt update -y
-# upgrade python??
+// upgrade python??
 
 apt install python3-pip
 
