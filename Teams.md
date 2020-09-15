@@ -27,7 +27,7 @@ Team Meeting Schedule: TBD
 ### Android Team
 Team Leads: @arun, @Jonathan Muller 
 
-Team Meeting Schedule: Alternating Fridays, 6:30pm
+Team Meeting Schedule: Alternating Fridays, 6:30pm. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NnRpdGFnOTdxM3VyMW1ndDU0dGYzZXR1YzRfMjAyMDA5MjZUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ### iOS Team
 Team Lead: @Alex Cornforth 
