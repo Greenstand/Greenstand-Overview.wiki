@@ -56,12 +56,16 @@ Team Meeting Schedule: TBD
 ## Enterprise Support Team
 A new team focused on deploying and managing software tools that help us manage our diverse and disperse virtual teams!  This includes features like managing our internal enterprise social platforms, wiki application, and content strategy.
 
-Team Meeting Schedule: TBD
+Team Lead: @zaven
+
+Team Meeting Schedule: Thursdays 9am
 
 ## GIS Team
 A new team focused on building out GIS data product outputs and providing added value GIS derived information to our tree captures.
 
-Team Meeting Schedule: TBD
+Team Lead: @zaven
+
+Team Meeting Schedule: Thursdays 10am
 
 
 
