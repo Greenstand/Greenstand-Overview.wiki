@@ -18,11 +18,17 @@ Team Lead: @mshells
 Team Meeting Schedule: Thursdays, time TBD
 
 
-## Android Team 
-This team builds our Treetracker Android application and explores additional Android application development (Troken, Payments app, etc).  
+## Mobile Application Team 
+This team builds our Treetracker applications and explores additional application development (Troken, Payments app, etc).  This team aims to work one unit, but has two subteams: Android and iOS
 
+Team Meeting Schedule: TBD
+
+### Android Team
 Team Leads: @arun, @Jonathan Muller 
 Team Meeting Schedule: Alternating Fridays, 6:30pm
+
+### iOS Team
+Team Lead: @Alex Cornforth 
 
 ## Image Analysis
 This team is for application platform, data science, and microservices engineers working on building image analysis, image recognition, and image data products within the Treetracker platform.
