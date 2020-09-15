@@ -53,5 +53,10 @@ A new team focused on deploying and managing software tools that help us manage 
 
 Team Meeting Schedule: TBD
 
+## GIS Team
+A new team focused on building out GIS data product outputs and providing added value GIS derived information to our tree captures.
+
+Team Meeting Schedule: TBD
+
 
 
