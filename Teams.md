@@ -21,8 +21,8 @@ This team builds our Treetracker Android application and explores additional And
 
 Team Meeting Schedule: Alternating Fridays, 6:30pm
 
-## Enterprise Support
-A new team focused on deploying and managing tools that help us manage our diverse and disperse virtual teams!
+## Enterprise Support Team
+A new team focused on deploying and managing software tools that help us manage our diverse and disperse virtual teams!  This includes features like managing our internal enterprise social platforms.
 
 Team Meeting Schedule: TBD
 
