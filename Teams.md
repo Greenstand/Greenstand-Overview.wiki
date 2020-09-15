@@ -8,21 +8,44 @@ Team Meeting Schedule: TBD
 ## Admin Panel Team
 This team develops our admin panel web application using React, Loopback, and Express.  This tool is used to verify, tag, and export tree data.
 
+Team Leads: @Dadiorchen, @Nick Charlton
 Team Meeting Schedule: TBD
 
 ## Wallet API Team
 This team builds the API for our wallet feature using node.js, providing the ability for planters, organizations, and individuals to hold and trade the impact of increment tree grown.
 
+Team Lead: @mshells
 Team Meeting Schedule: Thursdays, time TBD
 
 
 ## Android Team 
 This team builds our Treetracker Android application and explores additional Android application development (Troken, Payments app, etc).  
 
+Team Leads: @arun, @Jonathan Muller 
 Team Meeting Schedule: Alternating Fridays, 6:30pm
 
+## Image Analysis
+This team is for application platform, data science, and microservices engineers working on building image analysis, image recognition, and image data products within the Treetracker platform.
+
+Team Lead: @shubhom
+Team Meeting Schedule: TBD
+
+## Web Map & Wallet Team
+This team builds and maintains our web map application, which also includes the important wallet map feature.  In addition this team works on novel GIS challenges we face when delivering thousands of trees to our users.  node.js, React.
+
+Team Lead: TBD
+Team Meeting Schedule: TBD
+
+## Location Analysis Pipeline
+This meeting works on application platform, data science, and microservices engineers working on building the location analysis pipeline to solve the tree update matching problem.
+
+Team Lead: @zaven
+Team Meeting Schedule: TBD
+
 ## Enterprise Support Team
-A new team focused on deploying and managing software tools that help us manage our diverse and disperse virtual teams!  This includes features like managing our internal enterprise social platforms.
+A new team focused on deploying and managing software tools that help us manage our diverse and disperse virtual teams!  This includes features like managing our internal enterprise social platforms, wiki application, and content strategy.
 
 Team Meeting Schedule: TBD
+
+
 
