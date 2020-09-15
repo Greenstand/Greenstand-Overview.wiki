@@ -9,14 +9,15 @@ Team Meeting Schedule: TBD
 This team develops our admin panel web application using React, Loopback, and Express.  This tool is used to verify, tag, and export tree data.
 
 Team Leads: @Dadiorchen, @Nick Charlton
+
 Team Meeting Schedule: TBD
 
 ## Wallet API Team
 This team builds the API for our wallet feature using node.js, providing the ability for planters, organizations, and individuals to hold and trade the impact of increment tree grown.
 
 Team Lead: @mshells
-Team Meeting Schedule: Thursdays, time TBD
 
+Team Meeting Schedule: Thursdays, time TBD
 
 ## Mobile Application Team 
 This team builds our Treetracker applications and explores additional application development (Troken, Payments app, etc).  This team aims to work one unit, but has two subteams: Android and iOS
@@ -25,6 +26,7 @@ Team Meeting Schedule: TBD
 
 ### Android Team
 Team Leads: @arun, @Jonathan Muller 
+
 Team Meeting Schedule: Alternating Fridays, 6:30pm
 
 ### iOS Team
@@ -34,18 +36,21 @@ Team Lead: @Alex Cornforth
 This team is for application platform, data science, and microservices engineers working on building image analysis, image recognition, and image data products within the Treetracker platform.
 
 Team Lead: @shubhom
+
 Team Meeting Schedule: TBD
 
 ## Web Map & Wallet Team
 This team builds and maintains our web map application, which also includes the important wallet map feature.  In addition this team works on novel GIS challenges we face when delivering thousands of trees to our users.  node.js, React.
 
 Team Lead: TBD
+
 Team Meeting Schedule: TBD
 
 ## Location Analysis Pipeline Team
 This meeting works on application platform, data science, and microservices engineers working on building the location analysis pipeline to solve the tree update matching problem.
 
 Team Lead: @zaven
+
 Team Meeting Schedule: TBD
 
 ## Enterprise Support Team
