@@ -42,7 +42,7 @@ This team builds and maintains our web map application, which also includes the 
 Team Lead: TBD
 Team Meeting Schedule: TBD
 
-## Location Analysis Pipeline
+## Location Analysis Pipeline Team
 This meeting works on application platform, data science, and microservices engineers working on building the location analysis pipeline to solve the tree update matching problem.
 
 Team Lead: @zaven
