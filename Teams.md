@@ -58,8 +58,9 @@ A new team focused on deploying and managing software tools that help us manage 
 
 Team Lead: @zaven
 
-Team Meeting Schedule: Thursdays 9am 
-Calendar Link: https://calendar.google.com/event?action=TEMPLATE&tmeid=NzE5Nm02MHVtZmt2NXByMjJoc29tZjJzaG9fMjAyMDA5MTdUMTYwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&scp=ALL
+Team Meeting Schedule: Thursdays 9am
+ 
+Calendar Link: <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NzE5Nm02MHVtZmt2NXByMjJoc29tZjJzaG9fMjAyMDA5MTdUMTYwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_en.gif"></a>
 
 ## GIS Team
 A new team focused on building out GIS data product outputs and providing added value GIS derived information to our tree captures.
