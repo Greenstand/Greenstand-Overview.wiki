@@ -3,7 +3,7 @@
 ## Application Platform Team
 This team is for all engineers working to provide cloud services used by our application engineers. This includes k8s, logging, airflow, deployment, CI/CD, monitoring, alerting, etc!
 
-Team Meeting Schedule: TBD
+Team Meeting Schedule: Thursdays 4pm PST.  <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MzRjYmx1dGswYWppdTVvNWtiNjQ1cDBpbzFfMjAyMDA5MTdUMjMwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Admin Panel Team
 This team develops our admin panel web application using React, Loopback, and Express.  This tool is used to verify, tag, and export tree data.
