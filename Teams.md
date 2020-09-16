@@ -58,14 +58,14 @@ A new team focused on deploying and managing software tools that help us manage 
 
 Team Lead: @zaven
 
-Team Meeting Schedule: Thursdays 9am <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NzE5Nm02MHVtZmt2NXByMjJoc29tZjJzaG9fMjAyMDA5MTdUMTYwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Thursdays 9am PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NzE5Nm02MHVtZmt2NXByMjJoc29tZjJzaG9fMjAyMDA5MTdUMTYwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## GIS Team
 A new team focused on building out GIS data product outputs and providing added value GIS derived information to our tree captures.
 
 Team Lead: @zaven
 
-Team Meeting Schedule: Thursdays 10am <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXQ2N2Y2dmgxM3QyYjBuNG8zanRnNW9ldGhfMjAyMDA5MjRUMTcwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Thursdays 10am PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXQ2N2Y2dmgxM3QyYjBuNG8zanRnNW9ldGhfMjAyMDA5MjRUMTcwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 
 
