@@ -12,13 +12,13 @@ Team Leads: @Dadiorchen, @Nick Charlton
 
 Team Meeting Schedule: TBD
 
-## Wallet API Team
+## Wallet Microservice Team
 This team builds the API for our wallet feature using node.js, providing the ability for planters, organizations, and individuals to hold and trade the impact of increment tree grown.
 
 Team Lead: @mshells
 
-Team Meeting Schedule: Thursdays, time TBD
-
+Team Meeting Schedule: Thursdays, 5pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXRwZnA5cGlxMWNqcTFmOGFzMzh1YTUwdXVfMjAyMDA5MjVUMDAwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+ 
 ## Mobile Application Team 
 This team builds our Treetracker applications and explores additional application development (Troken, Payments app, etc).  This team aims to work one unit, but has two subteams: Android and iOS
 
@@ -27,7 +27,7 @@ Team Meeting Schedule: TBD
 ### Android Team
 Team Leads: @arun, @Jonathan Muller 
 
-Team Meeting Schedule: Alternating Fridays, 6:30pm. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NnRpdGFnOTdxM3VyMW1ndDU0dGYzZXR1YzRfMjAyMDA5MjZUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Alternating Fridays, 6:30pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NnRpdGFnOTdxM3VyMW1ndDU0dGYzZXR1YzRfMjAyMDA5MjZUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ### iOS Team
 Team Lead: @Alex Cornforth 
