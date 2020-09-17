@@ -40,7 +40,7 @@ Database: postgres w/ postGIS
 
 Object Storage: DO Spaces
 
-### Recovery
+### Recovery & Security
 
 Database Backups: ? 
 (currently just use DO managed backups, not good enough long term)
