@@ -16,8 +16,6 @@ Infrastructure Language: Terraform
 
 ### Services
 
-Database: postgres w/ postGIS
-
 Job Runner: Apache Airflow
 
 Queues: RabbitMQ
@@ -32,6 +30,12 @@ Alerting: Sentry.io
 
 Monitoring: prometheus
 
+
+### Digital Ocean Managed Services
+
+Database: postgres w/ postGIS
+
+Object Storage: DO Spaces
 
 ### Recovery
 
