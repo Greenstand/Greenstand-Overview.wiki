@@ -32,5 +32,4 @@ Monitoring: prometheus
 ## Recovery
 
 Database Backups: ? 
-
 (currently just use DO managed backups, not good enough long term)
