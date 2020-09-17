@@ -12,6 +12,8 @@ Infrastructure Language: Terraform
 
 ## Services
 
+Database: postgres w/ postGIS
+
 Job Runner: Apache Airflow
 
 Queues: RabbitMQ
@@ -25,3 +27,10 @@ Logging: ELK Stack
 Alerting: Sentry.io
 
 Monitoring: prometheus
+
+
+## Recovery
+
+Database Backups: ? 
+
+(currently just use DO managed backups, not good enough long term)
