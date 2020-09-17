@@ -8,9 +8,12 @@ Container-Orchestration: Kubernetes
 
 Containerization: Docker
 
+CI/CD: github actions w/ automatic semantic versioning (WIP, technologies to add?)
+
 Deployment Language: Ansible
 
 Infrastructure Language: Terraform
+
 
 ## Application Platform
 
@@ -50,6 +53,7 @@ Simple Queue Service
 S3
 
 Cloudfront CDN
+
 
 
 
