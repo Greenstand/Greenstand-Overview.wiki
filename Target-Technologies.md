@@ -1,6 +1,8 @@
+Our primary cloud is Digital Ocean.  We also use select services in AWS for features needing global accessbility.
 
+# Digital Ocean Cloud Segment
 
-# Infrastructure and Deployment
+## Infrastructure and Deployment
 
 Container-Orchestration: Kubernetes
 
@@ -10,9 +12,9 @@ Deployment Language: Ansible
 
 Infrastructure Language: Terraform
 
-# Application Platform
+## Application Platform
 
-## Services
+### Services
 
 Database: postgres w/ postGIS
 
@@ -22,7 +24,7 @@ Queues: RabbitMQ
 
 
 
-## Quality of Service
+### Quality of Service
 
 Logging: ELK Stack
 
@@ -31,7 +33,20 @@ Alerting: Sentry.io
 Monitoring: prometheus
 
 
-## Recovery
+### Recovery
 
 Database Backups: ? 
 (currently just use DO managed backups, not good enough long term)
+
+
+# AWS Cloud Segment
+
+Simple Queue Service
+
+S3
+
+Cloudfront CDN
+
+
+
+
