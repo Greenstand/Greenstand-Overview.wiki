@@ -23,7 +23,7 @@ Job Runner: Apache Airflow
 
 Queues: RabbitMQ
 
-
+Data Portal: CKAN
 
 ### Quality of Service
 
@@ -56,5 +56,7 @@ Cloudfront CDN
 
 
 
+# Other Cloud Needs
 
+Machine Learning Platform
 
