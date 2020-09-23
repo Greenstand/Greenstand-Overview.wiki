@@ -44,7 +44,7 @@ This team builds and maintains our web map application, which also includes the 
 
 Team Lead: TBD
 
-Team Meeting Schedule: TBD
+Team Meeting Schedule: Thursdays 2pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NWRxa3VuZTR1amRsbXEwNXB2YmtjZzdlN2JfMjAyMDA5MjRUMjEwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Location Analysis Pipeline Team
 This meeting works on application platform, data science, and microservices engineers working on building the location analysis pipeline to solve the tree update matching problem.
