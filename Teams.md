@@ -10,7 +10,7 @@ This team develops our admin panel web application using React, Loopback, and Ex
 
 Team Leads: @Dadiorchen, @Nick Charlton
 
-Team Meeting Schedule: 8AM PST  <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MDBzYXBoc2ZjY2YyajFndTlkOGg3NzQ2NjZfMjAyMDEwMTVUMTUwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link></a>
+Team Meeting Schedule: 8AM PST  <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MDBzYXBoc2ZjY2YyajFndTlkOGg3NzQ2NjZfMjAyMDEwMTVUMTUwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Wallet Microservice Team
 This team builds the API for our wallet feature using node.js, providing the ability for planters, organizations, and individuals to hold and trade the impact of increment tree grown.
