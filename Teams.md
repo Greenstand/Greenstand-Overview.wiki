@@ -35,7 +35,7 @@ Team Meeting Schedule: Alternating Fridays, 6:30pm PST. <a target="_blank" href=
 ### iOS Team
 Team Lead: @Alex Cornforth 
 
-## Image Analysis
+## Image Analysis Team
 This team is for application platform, data science, and microservices engineers working on building image analysis, image recognition, and image data products within the Treetracker platform.
 
 Team Lead: @shubhom
