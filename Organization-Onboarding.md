@@ -22,6 +22,8 @@ The entity_relationship table stores organizational hierarchies used by various 
 
 ## Creating new admin_role descriptions when necessary
 The _admin_role_ table gives admin users different kinds of access to features and data in the admin panel.  Features are controlled by named policies that are assigned to the role in the _policies_ JSON field.  This field also has an optional _organization_ key that is used to restrict access to just data belonging to extended child relationships to the organization id.  The organization id is the entity id (primary key of entity table) for the organization corresponding to the role.
-
+```
+{"policies":[{"name":"list_tree","description":"Can view trees"},{"name":"approve_tree","description":"Can approve/reject trees"},{"name":"list_planter","description":"Can view planters"},{"name":"manage_planter","description":"Can modify planter information"}],"organization":{"name":"freetown","id":178}}
+```
 
 
