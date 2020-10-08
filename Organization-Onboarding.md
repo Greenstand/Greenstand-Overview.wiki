@@ -1,5 +1,5 @@
 
-# Creating entity records for new planters
+## Creating entity records for new planters
 
 Planter records are created in the _planter_ table each time a new planter identifier (email or phone number) is used to log into the app.  Every planter record needs to be linked to an existing or newly created _entity_ record with person type.  Often this needs to be done when planters belonging to a particular planting organizing join the platform, and need to be connected to their parent organization.
 
@@ -10,7 +10,7 @@ Planter records are created in the _planter_ table each time a new planter ident
 3. Assign _planter.person_id_ to the id of this entity
 
 
-# Connecting new person records to correct parent organization by inserting into entity_relationship table
+## Connecting new person records to correct parent organization by inserting into entity_relationship table
 The entity_relationship table stores organizational hierarchies used by various systems.  We want to assign a given entity to the correct parent organization by creating a record in this table.
 
 1. Find id of child entity (for instance a planter)
@@ -20,6 +20,8 @@ The entity_relationship table stores organizational hierarchies used by various 
   * _role_ is the particular role of the child with respect to the parent for each entry in _entity_relationship_
 
 
+## Creating new admin_role descriptions when necessary
+The _admin_role_ table gives admin users different kinds of access to features and data in the admin panel.  Features are controlled by named policies that are assigned to the role in the _policies_ JSON field.  This field also has an optional _organization_ key that is used to restrict access to just data belonging to extended child relationships to the organization id.  The organization id is the entity id (primary key of entity table) for the organization corresponding to the role.
 
-11:42
-3. Creating new admin_role descriptions when necessary
+
+
