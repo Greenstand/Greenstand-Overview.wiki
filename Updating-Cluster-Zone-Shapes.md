@@ -1,4 +1,11 @@
-## Testing new cluster regions locally
+## Testing new cluster regions locally - new, streamlined process
+1. Create desired cluster shape features in QGIS
+2. Use field calculator create and save a unique, serial column called 'gid' based on row number
+3. Export the shapefile as a postgres SQL file
+4. Use a modified version of update_region.sh to process and load this SQL file into local postgres/postgis
+5. View the locally running version of the treetracker web map to assess cluster regions
+
+## Testing new cluster regions locally - legacy process
 1. Create desired cluster shape features in QGIS
 1. Decided if you want to backed up database locally so you have a restore point
 2. Save shapefile from QGIS into postgis as new table in import schema
