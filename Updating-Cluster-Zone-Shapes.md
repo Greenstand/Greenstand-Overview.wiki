@@ -11,7 +11,7 @@
 8. Refresh materialized view
 
 
-## Publishing shapes for testing and production
+## Publishing shapes for test and production
 After determining that cluster shape features work well locally, export the shape files and store them on github
 1. Somehow we get the pgsql dump of our new shapefile
    1. File type is '??'
@@ -22,3 +22,6 @@ After determining that cluster shape features work well locally, export the shap
 4. upload this file into github
    1. https://github.com/Greenstand/treetracker-gis
 5. upload a tar.gz of the shapefile source itself
+
+## Deploying shapes into a test and production
+1. https://github.com/Greenstand/treetracker-database/blob/master/main/sql/update_region/update_regions.sh
