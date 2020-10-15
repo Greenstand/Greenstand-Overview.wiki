@@ -1,5 +1,6 @@
 ## Testing new cluster regions locally
 1. Create desired cluster shape features in QGIS
+1. Decided if you want to backed up database locally so you have a restore point
 2. Save shapefile from QGIS into postgis as new table in import schema
    1. Drop temporary table if already exists for this database session
 3. Copy new table to temporary table and prepare that data
@@ -20,3 +21,4 @@ After determining that cluster shape features work well locally, export the shap
    1. tar -cvzf {filename}.pgsql.tar.gz {filename}.pgsq
 4. upload this file into github
    1. https://github.com/Greenstand/treetracker-gis
+5. upload a tar.gz of the shapefile source itself
