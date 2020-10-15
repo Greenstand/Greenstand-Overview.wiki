@@ -2,4 +2,4 @@ The web map consists of an html/jquery frontend using google maps javascript lib
 
 [[Spatial Clustering Strategy|web-map-spatial-clustering-strategy]]
 
-[[Update Cluster Zone Shapes]]
+[[Updating Cluster Zone Shapes]]
