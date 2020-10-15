@@ -4,6 +4,7 @@
 3. Export the shapefile as a postgres SQL file
    1. Check that gid field is exported
    2. IMPORTANT: set 'geometry name' parameter to 'geom'
+   3. IMPORTANT: set 'schema' parameter to 'import'
 4. Use a modified version of update_region.sh to process and load this SQL file into local postgres/postgis
 5. View the locally running version of the treetracker web map to assess cluster regions
 
