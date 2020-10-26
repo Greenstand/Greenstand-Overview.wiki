@@ -20,7 +20,10 @@ This team builds the API for our wallet feature using node.js, providing the abi
 
 Team Lead: @mshells
 
-Team Meeting Schedule: Thursdays, 5pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXRwZnA5cGlxMWNqcTFmOGFzMzh1YTUwdXVfMjAyMDA5MjVUMDAwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Thursday 9:30pm EST and Friday 9:30pm EST (alternating, each meeting occurs every 2 weeks)
+<a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=czJwNnEwdXZyc3ZrYXEwM2FjaHI3ajkyZzlfMjAyMDEwMzBUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+<a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MWpwNjY4dTlmYmJ2Y2d2cjRwaTJnMGwxYjhfMjAyMDExMDdUMDIzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+
  
 ## Mobile Application Team 
 This team builds our Treetracker applications and explores additional application development (Troken, Payments app, etc).  This team aims to work one unit, but has two subteams: Android and iOS
@@ -71,5 +74,9 @@ Team Lead: @zaven
 
 Team Meeting Schedule: Thursdays 10am PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXQ2N2Y2dmgxM3QyYjBuNG8zanRnNW9ldGhfMjAyMDA5MjRUMTcwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
+## Data Management Team
+A team focused on many aspects of managing our data.  Schemas, ETL, and data sharing are some current areas of focus
+
+Team Meeting Schedule: Thursdays 1pm PST
 
 
