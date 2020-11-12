@@ -33,10 +33,11 @@ Team Meeting Schedule: TBD
 ### Android Team
 Team Leads: @arun, @Jonathan Muller 
 
-Team Meeting Schedule: Alternating Fridays, 6:30pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NnRpdGFnOTdxM3VyMW1ndDU0dGYzZXR1YzRfMjAyMDA5MjZUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Alternating Thursdays, 6:30pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NnRpdGFnOTdxM3VyMW1ndDU0dGYzZXR1YzRfMjAyMDA5MjZUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ### iOS Team
 Team Lead: @Alex Cornforth 
+Team Meeting Schedule: Meeting combined with Android Team meeting, time listed above.
 
 ## Image Analysis Team
 This team is for application platform, data science, and microservices engineers working on building image analysis, image recognition, and image data products within the Treetracker platform.
@@ -49,8 +50,7 @@ Team Meeting Schedule: Sunday 10am EST/7am PST
 ## Web Map & Wallet Team
 This team builds and maintains our web map application, which also includes the important wallet map feature.  In addition this team works on novel GIS challenges we face when delivering thousands of trees to our users.  node.js, React.
 
-Team Lead: TBD
-
+Core contributors: @dadiorchen, @holden_altaffer
 Team Meeting Schedule: Thursdays 2pm PST. <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=NWRxa3VuZTR1amRsbXEwNXB2YmtjZzdlN2JfMjAyMDA5MjRUMjEwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Location Analysis Pipeline Team
@@ -58,7 +58,8 @@ This meeting works on application platform, data science, and microservices engi
 
 Team Lead: @zaven
 
-Team Meeting Schedule: TBD
+Team Meeting Schedule: Thursdays, 10am PST 
+<a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXQ2N2Y2dmgxM3QyYjBuNG8zanRnNW9ldGhfMjAyMDExMTJUMTgwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Enterprise Support Team
 A new team focused on deploying and managing software tools that help us manage our diverse and disperse virtual teams!  This includes features like managing our internal enterprise social platforms, wiki application, and content strategy.
@@ -77,6 +78,6 @@ Team Meeting Schedule: Thursdays 10am PST <a target="_blank" href="https://calen
 ## Data Management Team
 A team focused on many aspects of managing our data.  Schemas, ETL, and data sharing are some current areas of focus
 
-Team Meeting Schedule: Thursdays 1pm PST
-
+Team Meeting Schedule: Thursdays 1pm PST 
+<a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=M2RhbWNmZjlxcGZiYjQ0Y3I0dWY4cDlrdTFfMjAyMDExMTJUMjEwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
