@@ -73,7 +73,7 @@ A new team focused on building out GIS data product outputs and providing added 
 
 Team Lead: @zaven
 
-Team Meeting Schedule: Thursdays 10am PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MXQ2N2Y2dmgxM3QyYjBuNG8zanRnNW9ldGhfMjAyMDA5MjRUMTcwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+Team Meeting Schedule: Tuesdays at 5pm PST <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MGRiYzZuNnVnajYzODJzNXRkaXNqZ2cwNWRfMjAyMDExMThUMDEwMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
 
 ## Data Management Team
 A team focused on many aspects of managing our data.  Schemas, ETL, and data sharing are some current areas of focus
