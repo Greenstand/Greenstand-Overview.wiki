@@ -5,3 +5,5 @@
 select bulk_data from bulk_tree_upload where bulk_data -> 'registrations' @> '[{"device_identifier" : "a3243cf6b33d7db3"}]';
 
 select bulk_data->'trees'->>0  from bulk_tree_upload where bulk_data -> 'trees' @> '[{"planter_identifier" : "0922166"}]';
+
+select * from (select jsonb_array_elements(bulk_data->'locations') from bulk_tree_upload where bulk_data -> 'locations' @> '[{"treeUuid" : "cef0e3f1-b891-4e37-886f-6159ee6710df" }]' ) l where l.jsonb_array_elements->>'treeUuid' = 'cef0e3f1-b891-4e37-886f-6159ee6710df';
