@@ -12,3 +12,9 @@ select * from (select jsonb_array_elements(bulk_data->'locations') from bulk_tre
 
 select id, uuid, time_created from trees where estimated_geometric_location =  ST_GeomFromText('POINT(0.0 0.0)', 4326)
 order by id desc;
+
+## User Setup
+
+CREATE USER username WITH PASSWORD 'password';
+
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO data;
