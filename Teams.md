@@ -18,11 +18,11 @@ Team Meeting Schedule: 8AM PST  <a target="_blank" href="https://calendar.google
 ## Wallet Microservice Team
 This team builds the API for our wallet feature using node.js, providing the ability for planters, organizations, and individuals to hold and trade the impact of increment tree grown.
 
-Team Lead: @mshells
+Team Lead: @mzyau
 
-Team Meeting Schedule: Thursday 6:30pm EST / 9:30pm EST and Friday 6:30pm EST / 9:30pm EST (alternating, each meeting occurs every 2 weeks)
+Team Meeting Schedule: Thursday 6:30pm EST / 9:30pm EST 
 <a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=czJwNnEwdXZyc3ZrYXEwM2FjaHI3ajkyZzlfMjAyMDEwMzBUMDEzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
-<a target="_blank" href="https://calendar.google.com/event?action=TEMPLATE&amp;tmeid=MWpwNjY4dTlmYmJ2Y2d2cjRwaTJnMGwxYjhfMjAyMDExMDdUMDIzMDAwWiBncmVlbnN0YW5kLm9yZ19mYzBkYWxqbmJwc3VwdDZza2JiNzdta3VxMEBn&amp;tmsrc=greenstand.org_fc0daljnbpsupt6skbb77mkuq0%40group.calendar.google.com&amp;scp=ALL">Calendar Link</a>
+
 
  
 ## Mobile Application Team 
