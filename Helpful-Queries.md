@@ -18,3 +18,7 @@ order by id desc;
 CREATE USER username WITH PASSWORD 'password';
 
 GRANT SELECT ON ALL TABLES IN SCHEMA public TO data;
+
+## Audit Log
+
+select * from audit where (operation -> 'payload' ->> 'approved') = 'false';
